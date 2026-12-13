@@ -20,7 +20,7 @@ Approved direction for Version 1. The investigation that led here is preserved i
 - When a task identifies an established protocol, a suitable existing library is assessed before a custom protocol implementation is recommended. The assessment considers reliability, maintenance, ESP32 compatibility, bounded or non-blocking execution, diagnostics, resource use, learning value, and complexity. Using a library does not remove the need to understand the electrical interface, framing, addressing, configuration, and failure diagnosis.
 - Requirements choose hardware. See [../requirements/engineering-principles.md](../requirements/engineering-principles.md).
 - Git history is preserved. Generated dependencies, build outputs, and caches are not tracked.
-- Legacy Node.js and Next.js projects stay in `archive/` and are not part of the controller.
+- The retired Node.js and Next.js projects are not part of the controller and are not kept in the working tree. Git history is the record of that software. Task 000 first moved it to `archive/`; a later cleanup removed that directory. The Task 000 record still describes the move.
 
 ```mermaid
 flowchart TD

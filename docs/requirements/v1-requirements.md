@@ -81,4 +81,4 @@ The following are not part of Version 1, and this repository does not gain infra
 - 230 V grow-light control
 - Misting pump control
 
-The retired Node.js demo and Next.js scaffold are in [../../archive/README.md](../../archive/README.md) for reference only.
+The retired Node.js demo and Next.js scaffold are outside Version 1. They are not in this working tree. Git history preserves them.

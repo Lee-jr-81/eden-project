@@ -99,3 +99,15 @@ Staged summary: 12 added, including this file, 1 modified, 36 renames, and 1,164
 Accepted by the project owner. The relocation of the root Node.js manifests into `archive/root-node/` is approved.
 
 Task 001 — ESP32 bring-up is not authorised. It starts only with a separate authorisation.
+
+## Amendment — archive removed from the working tree
+
+After acceptance, the project owner directed that the working tree not keep a second copy of the retired software. Git history already preserves it. This amendment does not change the record above: Task 000 did create `archive/`, and that commit still contains it.
+
+The cleanup then:
+
+- Deleted `archive/edge-hub/`, `archive/dashboard/`, `archive/root-node/`, and `archive/README.md` from the working tree.
+- Deleted the ignored Node and Next.js artifacts that had been left on disk: the root `node_modules/`, `archive/edge-hub/node_modules/`, `archive/dashboard/node_modules/`, `archive/dashboard/.next/`, and `archive/dashboard/next-env.d.ts`.
+- Removed `.gitignore` rules that applied only to that retired stack.
+
+The outstanding-issues note that those artifacts could remain on disk described the accepted Task 000 tree. It is left in place. Those files are no longer on disk.

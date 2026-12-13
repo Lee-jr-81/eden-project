@@ -4,7 +4,7 @@ This file preserves the revised repository audit as the approved baseline for Ed
 
 Two sentences in that text say Task 000 is not yet authorised, and that repository changes must wait. Those sentences describe the audit at approval time. Task 000 was authorised afterwards. Its record is [../tasks/000-repository-preparation.md](../tasks/000-repository-preparation.md).
 
-Paths such as `edge-hub/` and `dashboard/` are the locations at audit time. Task 000 moved those trees to `archive/edge-hub/` and `archive/dashboard/` without editing their contents.
+Paths such as `edge-hub/` and `dashboard/` are the locations at audit time. Task 000 moved those trees to `archive/edge-hub/` and `archive/dashboard/` without editing their contents. A later cleanup removed `archive/` from the working tree because Git history already preserves that software. The sentence above is unchanged as a record of what Task 000 did.
 
 Working documents derived from this audit:
 

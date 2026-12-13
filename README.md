@@ -41,9 +41,8 @@ Principles: [docs/requirements/engineering-principles.md](docs/requirements/engi
 
 - [docs/](docs/tasks/roadmap.md) — requirements, architecture, the approved audit, the task method, and the roadmap
 - [hardware/notes/](hardware/notes/inventory.md) — parts on hand and the checks still open
-- [archive/](archive/README.md) — the retired Node.js demo and Next.js scaffold, kept for reference
 
-`firmware/`, `hmi/`, wiring notes, and datasheets are added when those tasks have something to put there.
+`firmware/`, `hmi/`, wiring notes, and datasheets are added when those tasks have something to put there. The retired Node.js and Next.js work is not kept in this tree. Git history still contains it.
 
 ## Status
 
